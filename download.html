@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download Spoke for Android</title>
+<meta name="description" content="Download Spoke for Android. Direct APK install, no store required.">
+<link rel="icon" href="assets/spoke-mark.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .dl-hero{
+    position:relative;
+    padding:100px 6vw 60px; text-align:center;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .dl-hero::before{
+    content:''; position:absolute; inset:0 auto auto 50%; transform:translateX(-50%);
+    top:-120px; width:640px; height:640px; border-radius:50%;
+    background:radial-gradient(circle, rgba(47,123,255,0.18), transparent 65%);
+    pointer-events:none;
+  }
+  .dl-mark{ width:64px; height:64px; margin-bottom:22px; }
+  .dl-hero h1{ font-size:clamp(2rem,4vw,2.8rem); font-weight:800; color:var(--text-hi); max-width:18ch; }
+  .dl-hero p.lede{ margin-top:16px; color:var(--text-mid); max-width:44ch; font-size:1.02rem; }
+
+  .dl-card{
+    margin-top:44px; width:100%; max-width:460px;
+    border:1px solid var(--line); border-radius:var(--radius-lg);
+    background:linear-gradient(180deg, rgba(16,26,52,0.6), rgba(11,18,38,0.35));
+    box-shadow:var(--shadow-lift);
+    padding:34px;
+  }
+  .dl-card-top{ display:flex; align-items:center; gap:14px; }
+  .dl-card-top img{ width:52px; height:52px; border-radius:14px; }
+  .dl-card-top .name{ font-family:var(--font-display); font-weight:700; font-size:1.15rem; color:var(--text-hi); }
+  .dl-card-top .meta{ font-family:var(--font-mono); font-size:0.78rem; color:var(--text-low); margin-top:3px; }
+
+  .dl-btn{
+    margin-top:24px; width:100%; justify-content:center;
+    font-size:1.02rem; padding:16px 0;
+  }
+  .dl-specs{
+    margin-top:22px; display:grid; grid-template-columns:1fr 1fr; gap:12px;
+    border-top:1px solid var(--line); padding-top:20px;
+  }
+  .dl-spec .label{ font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-low); }
+  .dl-spec .value{ margin-top:4px; font-size:0.92rem; color:var(--text-hi); font-weight:500; }
+
+  /* ---------- Install steps ---------- */
+  .section{ padding:80px 0 40px; }
+  .section-head{ max-width:56ch; margin:0 auto 44px; text-align:center; }
+  .section-head h2{ font-size:clamp(1.5rem,2.4vw,1.9rem); color:var(--text-hi); }
+  .section-head p{ margin-top:12px; color:var(--text-mid); }
+
+  .steps{ max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:0; }
+  .step{ display:flex; gap:20px; padding:22px 0; border-bottom:1px solid var(--line); }
+  .step:last-child{ border-bottom:none; }
+  .step .num{
+    flex:none; width:34px; height:34px; border-radius:50%;
+    border:1px solid var(--line); display:flex; align-items:center; justify-content:center;
+    font-family:var(--font-mono); font-size:0.85rem; color:var(--cyan-300);
+  }
+  .step h3{ font-size:1rem; color:var(--text-hi); font-weight:600; }
+  .step p{ margin-top:6px; color:var(--text-mid); font-size:0.92rem; }
+
+  .note{
+    max-width:640px; margin:32px auto 0; padding:16px 20px;
+    border:1px solid var(--line); border-radius:var(--radius-md);
+    background:rgba(92,152,255,0.06);
+    color:var(--text-mid); font-size:0.88rem;
+  }
+  .note strong{ color:var(--text-hi); }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-brand" href="index.html">
+    <img src="assets/spoke-mark.png" alt="">
+    <span>Spoke</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">About</a>
+    <a class="active" href="download.html">Download</a>
+  </div>
+</nav>
+
+<header class="dl-hero wrap">
+  <img class="dl-mark" src="assets/spoke-mark.png" alt="Spoke">
+  <div class="eyebrow">Android · Direct install</div>
+  <h1>Download Spoke</h1>
+  <p class="lede">One file, installed in under a minute. No store account, no waiting on a review queue.</p>
+
+  <div class="dl-card">
+    <div class="dl-card-top">
+      <img src="assets/spoke-mark.png" alt="">
+      <div>
+        <div class="name">Spoke for Android</div>
+        <div class="meta">com.vynix.spoke</div>
+      </div>
+    </div>
+
+    <a class="btn btn-primary dl-btn" href="spoke.apk" download>Download APK — 12.9 MB</a>
+
+    <div class="dl-specs">
+      <div class="dl-spec"><div class="label">Version</div><div class="value">1.0</div></div>
+      <div class="dl-spec"><div class="label">Requires</div><div class="value">Android 8.0+</div></div>
+      <div class="dl-spec"><div class="label">Format</div><div class="value">.apk</div></div>
+      <div class="dl-spec"><div class="label">Source</div><div class="value">Direct download</div></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="section">
+    <div class="section-head">
+      <h2>Installing it</h2>
+      <p>Spoke isn't on the Play Store, so Android needs one extra permission the first time.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <h3>Download the file</h3>
+          <p>Tap the button above from your Android phone. It'll land in your Downloads folder.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <h3>Allow this install</h3>
+          <p>Open the downloaded file. If Android blocks it, tap <strong>Settings</strong> on the prompt and turn on <strong>Allow from this source</strong> — this is normal for any app installed outside the Play Store.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <h3>Install and open</h3>
+          <p>Tap install, then open Spoke and sign in with Google or your email to get started.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>Why the warning?</strong> Android shows this for every app that doesn't come from the Play Store — it's not specific to Spoke. The file comes straight from this page.
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-brand">
+    <img src="assets/spoke-mark.png" alt="">
+    <span>Spoke — a Vynix production</span>
+  </div>
+  <div>
+    <a href="index.html" style="color:var(--text-low)">About</a>
+  </div>
+</footer>
+
+</body>
+</html>
